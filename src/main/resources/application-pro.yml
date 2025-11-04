@@ -1,0 +1,6 @@
+server:
+  port: 9443
+
+app:
+  cors:
+    origins: "http://localhost:3000"

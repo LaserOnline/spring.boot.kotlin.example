@@ -1,0 +1,13 @@
+services:
+  spring-boot-demo-restapi:
+    container_name: spring-boot-demo-restapi
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8081:8081"
+    environment:
+      SPRING_PROFILES_ACTIVE: dev
+      SERVER_PORT: 8081
+      APP_CORS_ORIGINS: "http://localhost:3000"
+      restart: unless-stopped
